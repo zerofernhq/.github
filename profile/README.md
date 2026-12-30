@@ -22,6 +22,14 @@ What happens after you type a web address? Our networking lessons use diagrams t
 
 A signed-in user can open an invoice. Should they be able to open *this* invoice? We review permissions with questions like this and test whether customers can see only their own records.
 
+## Featured Projects
+
+A selection of projects created by members of the Zerofern community.
+
+| Project | Author | Repository |
+| :--- | :--- | :--- |
+| **XSSentinel** | [Rafasha Alfiandi](https://github.com/rafashaalfiandi) | [View Repository](URL_REPOSITORY) |
+
 ## Work with us
 
 For a first contribution, pick a [public repository](https://github.com/orgs/zerofernhq/repositories) and try its setup instructions. If a step is unclear, open an issue with what you expected and what happened.
