@@ -22,13 +22,14 @@ What happens after you type a web address? Our networking lessons use diagrams t
 
 A signed-in user can open an invoice. Should they be able to open *this* invoice? We review permissions with questions like this and test whether customers can see only their own records.
 
-## Featured Projects
+## Our Mission
 
-A selection of projects created by members of the Zerofern community.
+Our mission is to make software engineering and cybersecurity more accessible through education, collaboration, and open-source contributions.
 
-| Project | Author | Repository |
-| :--- | :--- | :--- |
-| **XSSentinel** | [Rafasha Alfiandi](https://github.com/rafashaalfiandi) | [View Repository](URL_REPOSITORY) |
+- **Share Knowledge** — Make technical knowledge easier to understand and accessible to everyone.
+- **Encourage Collaboration** — Bring developers, security researchers, and learners together.
+- **Promote Responsible Research** — Encourage ethical security practices and responsible vulnerability disclosure.
+- **Support Growth** — Help members develop practical skills through shared experiences and continuous learning.
 
 ## Work with us
 
